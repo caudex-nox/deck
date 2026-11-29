@@ -1,75 +1,173 @@
 ---
-import RevealLayout from "../layouts/RevealLayout.astro";
-
-// Portada
-import Slide01 from "../components/slides/Slide01.astro";
-
-// Sección 1 — Identidad, Origen y Soluciones
-import SlideChap1 from "../components/slides/SlideChap1.astro"; // Separador Cap 1
-import Slide02 from "../components/slides/Slide02.astro";       // Quiénes somos
-import Slide03 from "../components/slides/Slide03.astro";       // Misión & Visión
-import Slide04 from "../components/slides/Slide04.astro";       // Portfolio (logos Orestes, Kanon, Deck)
-
-// Sección 2 — Diagnóstico del Entorno
-import SlideChap2 from "../components/slides/SlideChap2.astro"; // Separador Cap 2
-import Slide06 from "../components/slides/Slide06.astro";       // Macroentorno PEST
-import Slide07 from "../components/slides/Slide07.astro";       // 5 Fuerzas Porter
-import Slide05 from "../components/slides/Slide05.astro";       // Segmentos / Mercado Objetivo
-import SlideMicroentorno from "../components/slides/SlideMicroentorno.astro"; // Microentorno
-
-// Sección 3 — Estrategia Comercial y Previsión de Demanda
-import SlideChap3 from "../components/slides/SlideChap3.astro"; // Separador Cap 3
-import Slide08 from "../components/slides/Slide08.astro";       // 4P + Abell
-import SlideLevitt from "../components/slides/SlideLevitt.astro"; // Niveles de Producto Levitt
-import Slide09 from "../components/slides/Slide09.astro";       // Previsión de ventas Kanon
-import SlideRedes from "../components/slides/SlideRedes.astro"; // Presencia digital (redes y portfolio)
-
-// Sección 4 — Organización, Recursos Humanos y Viabilidad
-import SlideChap4 from "../components/slides/SlideChap4.astro"; // Separador Cap 4
-import Slide10 from "../components/slides/Slide10.astro";       // Estructura de puestos y roles
-import SlideOrganigrama from "../components/slides/SlideOrganigrama.astro"; // Organigrama funcional
-import Slide11 from "../components/slides/Slide11.astro";       // Propuesta de valor
-import Slide14 from "../components/slides/Slide14.astro";       // Conclusiones (Viabilidad, Diferenciación, Escalabilidad)
-
-// Cierre
-import Slide15 from "../components/slides/Slide15.astro";
+import "../styles/builder.css";
 ---
 
-<RevealLayout>
-  <div class="reveal">
-    <div class="slides">
-      <!-- Portada -->
-      <Slide01 />
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11120f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Deck · Creador de presentaciones</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Deck, inicio">
+          <span class="brand-mark">d.</span>
+          <span>deck<span class="brand-period">/</span></span>
+        </a>
+        <div class="topbar-center" id="project-status">Tu espacio para presentar ideas</div>
+        <div class="temporary-badge"><span></span> Proyecto temporal</div>
+      </header>
 
-      <!-- §1: Identidad, Origen y Soluciones -->
-      <SlideChap1 />
-      <Slide02 />
-      <Slide03 />
-      <Slide04 />
+      <main>
+        <section class="view setup-view" id="setup-view">
+          <div class="setup-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> PRESENTACIONES, A TU MANERA</p>
+            <h1>Las ideas merecen<br />una buena <em>forma.</em></h1>
+            <p class="lead">Elegí un punto de partida, combiná estilos y armá una presentación que se sienta tuya.</p>
+            <div class="setup-note">
+              <span class="note-icon">✳</span>
+              <span>Sin cuenta. Sin guardado. Solo tus ideas, durante esta sesión.</span>
+            </div>
+          </div>
 
-      <!-- §2: Diagnóstico del Entorno -->
-      <SlideChap2 />
-      <Slide06 />
-      <Slide05 />
-      <SlideMicroentorno />
-      <Slide07 />
+          <form class="setup-card" id="setup-form">
+            <div class="card-heading">
+              <span class="step-number">01</span>
+              <div>
+                <h2>Empezá un proyecto</h2>
+                <p>Primero, definamos la estructura.</p>
+              </div>
+            </div>
+            <label for="project-name">Nombre de la presentación</label>
+            <input id="project-name" name="projectName" maxlength="80" placeholder="Ej. Ideas para el futuro" required />
+            <label for="slide-count">Cantidad de diapositivas</label>
+            <div class="count-input">
+              <input id="slide-count" name="slideCount" type="number" min="1" max="30" value="8" required />
+              <span>diapositivas</span>
+            </div>
+            <button class="button button-primary button-wide" type="submit">Crear proyecto <span aria-hidden="true">→</span></button>
+            <p class="form-footnote">Podés cambiar el contenido y el estilo de cada diapositiva después.</p>
+          </form>
 
-      <!-- §3: Estrategia Comercial y Previsión de Demanda -->
-      <SlideChap3 />
-      <Slide08 />
-      <SlideLevitt />
-      <Slide09 />
-      <SlideRedes />
+          <div class="setup-index"><span>01</span><i></i><span>02</span><i></i><span>03</span></div>
+        </section>
 
-      <!-- §4: Organización, Recursos Humanos y Viabilidad -->
-      <SlideChap4 />
-      <Slide10 />
-      <SlideOrganigrama />
-      <Slide11 />
-      <Slide14 />
+        <section class="view workflow-view" id="templates-view" hidden>
+          <div class="workflow-heading">
+            <button class="text-button" type="button" data-action="back-setup">← Volver</button>
+            <div class="workflow-title">
+              <p class="eyebrow">PASO 02 <span class="eyebrow-line"></span> ELEGÍ EL RITMO</p>
+              <h1>Una historia, <em>muchas formas.</em></h1>
+              <p>Seleccioná un estilo para cada diapositiva. Podés mezclar y combinar.</p>
+            </div>
+            <div class="slide-step-count" id="template-step-count"></div>
+          </div>
+          <div class="template-workspace">
+            <aside class="slide-rail">
+              <div class="rail-heading"><span>RECORRIDO</span><span id="rail-total"></span></div>
+              <div class="slide-list" id="template-slide-list"></div>
+              <button class="text-button rail-back" type="button" data-action="back-setup">← Editar proyecto</button>
+            </aside>
+            <div class="template-picker">
+              <div class="picker-heading">
+                <div>
+                  <span class="small-label" id="active-slide-label">DIAPOSITIVA 01</span>
+                  <h2>¿Qué querés contar acá?</h2>
+                </div>
+                <label class="template-search">
+                  <span>BUSCAR ESTILOS O RAMAS</span>
+                  <input id="template-search" type="search" placeholder="Ej. mercado, innovacion, portada..." />
+                </label>
+              </div>
+              <div class="template-grid" id="template-grid"></div>
+              <p class="template-empty" id="template-empty" hidden>No hay estilos que coincidan con esa búsqueda.</p>
+              <nav class="template-pagination" id="template-pagination" aria-label="Páginas de estilos">
+                <button class="pagination-button" id="template-page-prev" type="button" aria-label="Página anterior">←</button>
+                <span id="template-page-label"></span>
+                <button class="pagination-button" id="template-page-next" type="button" aria-label="Página siguiente">→</button>
+              </nav>
+              <div class="picker-footer">
+                <button class="button button-quiet" id="template-prev" type="button">← Anterior</button>
+                <span id="template-selection-status"></span>
+                <button class="button button-quiet" id="randomize-templates" type="button">✳ Estilos al azar</button>
+                <button class="button button-primary" id="template-next" type="button">Siguiente diapositiva →</button>
+              </div>
+            </div>
+          </div>
+        </section>
 
-      <!-- Cierre -->
-      <Slide15 />
+        <section class="view editor-view" id="editor-view" hidden>
+          <div class="editor-toolbar">
+            <button class="text-button" type="button" data-action="back-templates">← Estilos</button>
+            <div class="editor-project-name" id="editor-project-name"></div>
+            <div class="toolbar-actions">
+              <span class="save-state"><span></span> Solo en esta sesión</span>
+              <button class="button button-quiet" id="present-button" type="button">▷ Presentar</button>
+            </div>
+          </div>
+          <div class="editor-workspace">
+            <aside class="editor-sidebar">
+              <div class="rail-heading"><span>DIAPOSITIVAS</span><span id="editor-slide-total"></span></div>
+              <div class="slide-list" id="editor-slide-list"></div>
+              <button class="add-slide-button" type="button" id="add-slide-button"><span>＋</span> Agregar diapositiva</button>
+              <div class="sidebar-bottom">
+                <button class="text-button" type="button" data-action="back-templates">← Cambiar estilos</button>
+                <span>Al cerrar esta pestaña, se borra el proyecto.</span>
+              </div>
+            </aside>
+            <section class="edit-panel">
+              <div class="edit-heading">
+                <div>
+                  <p class="eyebrow">CONTENIDO <span class="eyebrow-line"></span> <span id="editor-slide-number"></span></p>
+                  <h1 id="editor-slide-title">Editá tu diapositiva</h1>
+                </div>
+                <button class="icon-button danger" id="remove-slide-button" type="button" aria-label="Eliminar diapositiva" title="Eliminar diapositiva">×</button>
+              </div>
+              <div id="field-list" class="field-list"></div>
+              <div class="edit-navigation">
+                <button class="button button-quiet" id="editor-prev" type="button">← Anterior</button>
+                <button class="button button-quiet" id="editor-next" type="button">Siguiente →</button>
+              </div>
+            </section>
+            <section class="preview-panel">
+              <div class="preview-heading">
+                <span>VISTA PREVIA</span>
+                <span id="preview-layout-name"></span>
+              </div>
+              <div class="preview-frame">
+                <article class="slide-canvas" id="slide-preview" aria-live="polite"></article>
+              </div>
+              <div class="preview-footer"><span>Los cambios se ven al instante</span><span id="preview-counter"></span></div>
+            </section>
+          </div>
+        </section>
+      </main>
     </div>
-  </div>
-</RevealLayout>
+
+    <div class="presentation-mode" id="presentation-mode" hidden>
+      <header class="presentation-toolbar">
+        <button class="presentation-home" id="close-presentation" type="button">← Editar</button>
+        <span class="presentation-title" id="presentation-title"></span>
+        <div class="presentation-tools">
+          <button class="presentation-tool" id="overview-toggle" type="button">Vista general</button>
+          <button class="presentation-tool" id="fullscreen-toggle" type="button">Pantalla completa</button>
+        </div>
+      </header>
+      <button class="presentation-nav presentation-prev" id="presentation-prev" type="button" aria-label="Diapositiva anterior">←</button>
+      <article class="slide-canvas presentation-canvas" id="presentation-slide"></article>
+      <button class="presentation-nav presentation-next" id="presentation-next" type="button" aria-label="Diapositiva siguiente">→</button>
+      <div class="presentation-dots" id="presentation-dots" aria-label="Navegación de diapositivas"></div>
+      <div class="presentation-count" id="presentation-count"></div>
+      <div class="presentation-overview" id="presentation-overview" hidden></div>
+    </div>
+    <p class="presentation-message" id="presentation-message" role="status" hidden></p>
+
+    <script>
+      import "../scripts/builder";
+    </script>
+  </body>
+</html>
