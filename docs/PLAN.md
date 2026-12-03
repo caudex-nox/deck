@@ -13,8 +13,10 @@ La prioridad es reutilizar los ejemplos ya existentes en este repositorio y en l
 - La ruta principal (`src/pages/index.astro`) muestra un flujo de creación, selección de estilos, edición y presentación; ya no carga la presentación fija anterior.
 - Se puede crear un proyecto con nombre y entre 1 y 30 diapositivas. Desde el editor se pueden agregar o eliminar diapositivas, sin bajar de una.
 - Cada diapositiva puede elegir una plantilla individualmente. Hay búsqueda y paginación del catálogo: ocho resultados por página, en una cuadrícula de dos columnas por cuatro filas en pantallas amplias.
-- El catálogo contiene 10 estilos iniciales y 80 referencias a diapositivas de `develop`, `presentacion/caudex`, `presentacion/caudex-anim` y `presentacion/innovacion`. También se incluyen las diapositivas ubicadas en `_unused`.
-- Las referencias del catálogo son seleccionables y se identifican con su rama y archivo de origen. Sus diseños se asignan por ahora a ocho composiciones editables generales: portada, editorial, tarjetas, dato, cita, imagen, separador y cierre. **No son todavía reproducciones fieles de cada componente Astro original.**
+- El catálogo muestra únicamente 80 referencias a archivos fuente reales de `develop` (21 activas + 3 en `_unused`), `presentacion/caudex` (15), `presentacion/caudex-anim` (21 activas + 3 en `_unused`) y `presentacion/innovacion` (17). Se quitaron del catálogo las 14 definiciones auxiliares que inflaban la lista con opciones repetidas o no vinculadas a un archivo fuente.
+- Las referencias del catálogo son seleccionables y se identifican con su rama y archivo de origen. Hay 20 composiciones específicas basadas en ejemplos reales; las demás referencias todavía usan ocho composiciones generales.
+- Se migraron visualmente 20 patrones: portada Caudex, portada Innovación, separador de capítulo Caudex, cierre Caudex, dato destacado Innovación, presentación de equipo Caudex, identidad (misión/visión), productos, segmentos de mercado, PEST, modelo Levitt, microentorno, organigrama, presencia digital, tarjetas comparativas de empresas, comparativa de modelos, cinco fuerzas de Porter, tabla de líderes, hub tecnológico local y ventajas en tres pilares. Sus campos editables alimentan tanto la vista previa como la presentación, y se reutilizan para las referencias equivalentes del catálogo.
+- Métrica de progreso de esta etapa: 49/80 referencias (61,3%) usan un render específico; corresponden a 33/53 contenidos de archivo únicos (62,3%). Es cobertura de composición, no reproducción exacta: animaciones, iconos y algunos detalles visuales de los originales aún difieren, así que la fidelidad total es menor.
 - El editor genera sus campos según la composición, permite editar textos y usar enlaces de imagen, y muestra una vista previa en vivo. Los datos se mantienen en memoria; no se usa `localStorage`, `sessionStorage`, cuentas ni servidor de persistencia.
 - Se puede asignar estilos al azar para todo el proyecto conservando la cantidad y el contenido: portada al inicio, cierre o idea de conclusión al final y composiciones variadas para el desarrollo. El azar alterna los tipos de composición para evitar repeticiones consecutivas cuando hay opciones.
 - El modo de presentación ocupa la pantalla y ofrece anterior/siguiente, puntos navegables, vista general, pantalla completa y regreso al editor. También admite teclado, rueda del mouse y gestos horizontales táctiles. El nombre del proyecto se muestra centrado.
@@ -22,7 +24,7 @@ La prioridad es reutilizar los ejemplos ya existentes en este repositorio y en l
 
 ### Límites conocidos
 
-- Las 80 referencias son un inventario seleccionable, no 80 migraciones visuales completas. Muchas comparten una composición genérica, aunque sus componentes originales tengan estructuras o detalles visuales diferentes.
+- Las 80 referencias son versiones de archivos en cuatro snapshots de ramas, no 80 diseños únicos: al comparar el contenido exacto de los archivos hay 53 contenidos distintos, y algunos de ellos son variaciones del mismo diseño. Solo 49 de las 80 referencias están asociadas a una composición específica; las 31 restantes usan composiciones generales.
 - El proyecto se borra al recargar la página además de al cerrar la pestaña, porque el estado solo existe en memoria. Esto evita persistencia, pero no conserva el trabajo durante una recarga accidental.
 - Las imágenes se usan mediante URL; no se suben archivos.
 - No hay guardado, exportación a HTML/PDF, colaboración ni cuentas. La salida actual es la presentación en el navegador.
@@ -30,7 +32,7 @@ La prioridad es reutilizar los ejemplos ya existentes en este repositorio y en l
 
 ## Próximas etapas
 
-### 1. Migrar fielmente las plantillas
+### 1. Continuar la migración fiel de plantillas
 
 Prioridad principal. Comparar las diapositivas de origen entre ramas y agrupar las que compartan realmente una composición; conservar como variantes las que aporten diferencias visuales útiles. Para cada diseño que se migre:
 
@@ -39,7 +41,7 @@ Prioridad principal. Comparar las diapositivas de origen entre ramas y agrupar l
 - mantener la referencia a la rama y al archivo fuente;
 - verificar que editar los campos actualice tanto la vista previa como el modo de presentación.
 
-Conviene empezar por los patrones más reutilizables (portada, texto con imagen, tarjetas, dato destacado, separador y cierre) y después incorporar diseños más específicos, como gráficos, organigramas o diagramas. No hace falta convertir cada archivo repetido en una plantilla independiente si representa el mismo diseño.
+El lote migrado cubre portadas, separador, dato destacado, cierre, presentación de equipo, identidad, productos, segmentos de mercado, PEST, Levitt, microentorno, organigrama, presencia digital, comparativas, una tabla, un hub local y tarjetas de ventajas. El siguiente foco es el diagrama de posicionamiento de Abell/4P y las demás composiciones que aún usan diseños generales. No hace falta convertir cada archivo repetido en una plantilla independiente si representa el mismo diseño.
 
 ### 2. Mejorar la selección y edición
 
@@ -63,11 +65,11 @@ La versión actual pierde el proyecto también al recargar. Mantener el comporta
 
 - Añadir pruebas focalizadas para la asignación aleatoria (portada/cierre), paginación y cambios de plantilla que deben conservar el contenido.
 - Cuando corresponda ejecutar validaciones, probar flujo completo, diseño responsivo, compilación y consola del navegador.
-- Actualizar el README para explicar el creador, las plantillas, el estado temporal y cómo añadir una nueva plantilla editable.
+- README actualizado con el flujo del creador, el catálogo, el estado temporal y cómo añadir una variante; mantenerlo alineado a medida que se migren más estilos.
 
 ## Criterios para considerar completa la migración
 
-- Los estilos seleccionables reflejan diseños reales del catálogo y no solo ocho composiciones genéricas.
+- Los estilos seleccionables reflejan los diseños reales que se hayan migrado; el catálogo deja de presentar como equivalentes las referencias todavía genéricas.
 - Cada plantilla expone únicamente los campos que necesita y permite editarlos sin perder datos al cambiar de estilo.
 - La portada, las diapositivas intermedias y el cierre se pueden combinar en cualquier orden y se presentan correctamente.
 - El proyecto sigue funcionando sin cuentas ni persistencia permanente, y el comportamiento al recargar está claramente definido.

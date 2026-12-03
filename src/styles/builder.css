@@ -1217,6 +1217,1978 @@ button {
   color: var(--slide-accent);
 }
 
+.variant-caudex-cover {
+  justify-content: center;
+  gap: 5%;
+  background:
+    radial-gradient(ellipse 70% 60% at 20% 50%, rgba(255, 247, 205, 0.08), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 80% 80%, rgba(255, 247, 205, 0.04), transparent 60%),
+    #121212;
+}
+
+.variant-caudex-cover::before {
+  inset: 0 auto 0 0;
+  width: 4px;
+  border: 0;
+  background: linear-gradient(to bottom, transparent, var(--slide-accent), transparent);
+}
+
+.caudex-cover-identity {
+  position: relative;
+  z-index: 1;
+  width: min(62%, 540px);
+}
+
+.caudex-cover-rule {
+  display: block;
+  width: 32px;
+  height: 2px;
+  margin-bottom: 14px;
+  background: var(--slide-accent);
+}
+
+.caudex-cover-label,
+.innovation-cover-label {
+  display: block;
+  color: var(--slide-accent);
+  font: 600 clamp(8px, 0.85vw, 11px) "DM Mono", monospace;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.caudex-cover-identity .slide-title {
+  margin-top: 21px;
+  color: var(--slide-accent);
+  font-size: clamp(26px, 4vw, 52px);
+}
+
+.caudex-cover-divider,
+.closing-divider {
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin-top: 17px;
+  background: linear-gradient(to right, var(--slide-accent), transparent);
+}
+
+.caudex-cover-identity .slide-body {
+  margin-top: 16px;
+  margin-bottom: 20px;
+  color: #a79f8e;
+  font-size: clamp(11px, 1.5vw, 19px);
+}
+
+.caudex-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.caudex-tag {
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 247, 205, 0.35);
+  background: rgba(255, 247, 205, 0.05);
+  color: var(--slide-accent);
+  font: 600 clamp(8px, 0.9vw, 12px) "DM Mono", monospace;
+  letter-spacing: 0.04em;
+}
+
+.caudex-cover-image {
+  position: relative;
+  z-index: 1;
+  width: 27%;
+  max-height: 65%;
+  object-fit: contain;
+}
+
+.variant-innovation-cover {
+  isolation: isolate;
+  background: #121212;
+  text-align: center;
+}
+
+.variant-innovation-cover::before {
+  display: none;
+}
+
+.innovation-cover-background,
+.innovation-cover-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.innovation-cover-background {
+  z-index: -2;
+  object-fit: cover;
+  opacity: 0.3;
+  filter: blur(1px);
+}
+
+.innovation-cover-overlay {
+  z-index: -1;
+  background: linear-gradient(to bottom, #121212a8, #12121238 50%, #121212e8);
+}
+
+.innovation-cover-identity {
+  position: relative;
+  z-index: 1;
+  max-width: 90%;
+}
+
+.innovation-cover-rule {
+  display: block;
+  width: 72px;
+  height: 4px;
+  margin: 0 auto 20px;
+  background: #00f0ff;
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.5);
+}
+
+.innovation-cover-identity .slide-title {
+  color: #e2e2e2;
+  font-size: clamp(26px, 5vw, 64px);
+}
+
+.innovation-cover-identity .slide-title::first-letter {
+  color: #e2e2e2;
+}
+
+.innovation-cover-identity .slide-body {
+  margin: 18px auto 10px;
+  color: #a1a1aa;
+}
+
+.innovation-cover-label {
+  margin: 14px 0 0;
+  color: #00f0ff;
+}
+
+.variant-caudex-chapter {
+  isolation: isolate;
+  justify-content: flex-start;
+  background: #121212;
+}
+
+.variant-caudex-chapter::before {
+  display: none;
+}
+
+.chapter-back-number {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  right: -2%;
+  color: rgba(255, 247, 205, 0.035);
+  font: 900 clamp(180px, 38vw, 380px)/1 "Manrope", sans-serif;
+  letter-spacing: -0.08em;
+  transform: translateY(-53%);
+  user-select: none;
+}
+
+.chapter-side-line {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: linear-gradient(to bottom, transparent, var(--slide-accent), transparent);
+}
+
+.chapter-copy {
+  position: relative;
+  z-index: 1;
+  width: min(75%, 700px);
+  margin-left: 5%;
+}
+
+.chapter-label {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 247, 205, 0.3);
+  background: rgba(255, 247, 205, 0.05);
+  color: var(--slide-accent);
+  font: 600 10px "DM Mono", monospace;
+  letter-spacing: 0.18em;
+}
+
+.variant-caudex-chapter .slide-title {
+  color: var(--slide-accent);
+  font-size: clamp(30px, 5vw, 58px);
+}
+
+.chapter-copy .slide-body {
+  color: #a79f8e;
+}
+
+.variant-caudex-closing {
+  background:
+    radial-gradient(ellipse 65% 65% at 50% 50%, rgba(255, 247, 205, 0.06), transparent 65%),
+    #121212;
+  text-align: center;
+}
+
+.variant-caudex-closing::before {
+  display: none;
+}
+
+.closing-top-line,
+.closing-bottom-line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--slide-accent) 40%, #faf0b5 60%, transparent);
+}
+
+.closing-top-line {
+  top: 0;
+}
+
+.closing-bottom-line {
+  bottom: 0;
+}
+
+.closing-copy {
+  position: relative;
+  z-index: 1;
+  width: min(78%, 700px);
+}
+
+.closing-copy .slide-title {
+  color: var(--slide-accent);
+}
+
+.closing-divider {
+  margin: 20px auto;
+  background: linear-gradient(to right, var(--slide-accent), #faf0b5);
+}
+
+.closing-copy .slide-body {
+  margin: 0 auto 18px;
+  color: #a79f8e;
+}
+
+.closing-tags {
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.variant-innovation-stat {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    #121212;
+  background-size: 40px 40px;
+}
+
+.variant-innovation-stat::before {
+  display: none;
+}
+
+.innovation-stat-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.5fr);
+  align-items: center;
+  gap: 6%;
+}
+
+.innovation-stat-layout > .slide-eyebrow {
+  position: absolute;
+  top: -38px;
+  left: 0;
+}
+
+.innovation-stat-lead .stat-value {
+  color: #00f0ff;
+  font-size: clamp(38px, 7vw, 78px);
+  text-shadow: 0 0 20px rgba(0, 240, 255, 0.12);
+}
+
+.innovation-stat-title {
+  margin: 12px 0 0;
+  color: #e2e2e2;
+  font: 600 clamp(12px, 1.5vw, 19px)/1.35 "Manrope", sans-serif;
+}
+
+.innovation-stat-lead .slide-body {
+  font-size: clamp(8px, 1vw, 13px);
+}
+
+.innovation-stat-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.innovation-stat-card {
+  min-height: 100px;
+  padding: 14px;
+  border: 1px solid #2a2b26;
+  background: rgba(26, 28, 28, 0.85);
+}
+
+.innovation-stat-card .slide-card-number {
+  color: #00f0ff;
+}
+
+.innovation-stat-card .slide-card-text {
+  margin-top: 14px;
+  font-size: clamp(8px, 0.95vw, 12px);
+}
+
+.variant-caudex-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5.5% 7%;
+  background:
+    linear-gradient(rgba(255, 247, 205, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 247, 205, 0.025) 1px, transparent 1px),
+    #121212;
+  background-size: 42px 42px;
+}
+
+.variant-caudex-intro::before {
+  display: none;
+}
+
+.caudex-intro-header {
+  position: relative;
+  padding-top: 16px;
+}
+
+.caudex-intro-top-line {
+  position: absolute;
+  top: -25px;
+  left: -9%;
+  width: 118%;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--slide-accent) 40%, #faf0b5 60%, transparent);
+}
+
+.caudex-intro-header .slide-eyebrow {
+  margin-bottom: 15px;
+}
+
+.caudex-intro-columns {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 5%;
+}
+
+.caudex-intro-main .slide-title {
+  color: var(--slide-accent);
+  font-size: clamp(23px, 3.2vw, 43px);
+}
+
+.caudex-intro-main .slide-body {
+  color: #a79f8e;
+  font-size: clamp(9px, 1.1vw, 14px);
+}
+
+.caudex-value-cards {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.caudex-value-card {
+  padding: 10px 13px;
+  border: 1px solid rgba(255, 247, 205, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.caudex-value-card h3 {
+  margin: 0 0 4px;
+  color: var(--slide-accent);
+  font-size: clamp(8px, 0.9vw, 12px);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.caudex-value-card p {
+  margin: 0;
+  color: #a79f8e;
+  font-size: clamp(8px, 0.85vw, 11px);
+  line-height: 1.4;
+}
+
+.caudex-intro-footer {
+  margin: 12px 0 0;
+  padding: 9px 13px;
+  border-left: 3px solid var(--slide-accent);
+  background: rgba(255, 247, 205, 0.05);
+  color: #a79f8e;
+  font-size: clamp(8px, 0.9vw, 12px);
+}
+
+.variant-innovation-company-pair {
+  display: block;
+  padding: 5.5%;
+  background: #121212;
+}
+
+.variant-innovation-company-pair::before {
+  display: none;
+}
+
+.innovation-pair-heading {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 5%;
+  text-align: center;
+}
+
+.innovation-pair-heading .slide-title {
+  color: #e2e2e2;
+  font-size: clamp(19px, 2.8vw, 36px);
+}
+
+.innovation-company-pair {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  height: 70%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3%;
+}
+
+.innovation-company-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #292a25;
+  background: #181916;
+  text-align: center;
+}
+
+.innovation-company-card::before {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: #00f0ff;
+  content: "";
+}
+
+.innovation-company-image {
+  width: 100%;
+  height: 30%;
+  flex: 0 0 auto;
+  object-fit: cover;
+  opacity: 0.38;
+}
+
+.innovation-company-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  padding: 4% 5%;
+}
+
+.innovation-company-body h3 {
+  margin: 0 0 4px;
+  color: #e2e2e2;
+  font: 600 clamp(11px, 1.4vw, 18px) "Manrope", sans-serif;
+}
+
+.innovation-company-value {
+  margin: 2% 0;
+  color: #00f0ff;
+  font: 800 clamp(25px, 4vw, 52px)/1 "Manrope", sans-serif;
+}
+
+.innovation-company-caption {
+  color: #a1a1aa;
+  font: 500 clamp(7px, 0.8vw, 10px) "DM Mono", monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.innovation-company-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.innovation-company-tags span {
+  padding: 5px 8px;
+  border: 1px solid #34352f;
+  background: #20211d;
+  color: #d7d8d1;
+  font-size: clamp(7px, 0.75vw, 10px);
+}
+
+.variant-innovation-compare {
+  display: block;
+  padding: 7% 6%;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    #121212;
+  background-size: 42px 42px;
+}
+
+.variant-innovation-compare::before {
+  display: none;
+}
+
+.innovation-compare-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6%;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #2a2b26;
+}
+
+.innovation-compare-heading .slide-title {
+  padding-left: 12px;
+  border-left: 2px solid #00f0ff;
+  color: #e2e2e2;
+  font-size: clamp(18px, 2.7vw, 34px);
+}
+
+.innovation-compare-label {
+  flex: 0 0 auto;
+  color: #00f0ff;
+  font: 500 clamp(7px, 0.85vw, 11px) "DM Mono", monospace;
+  letter-spacing: 0.08em;
+}
+
+.innovation-compare-columns {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3%;
+}
+
+.innovation-compare-card {
+  position: relative;
+  min-width: 0;
+  padding: 8% 7%;
+  border: 1px solid #2a2b26;
+  background: #181916;
+}
+
+.innovation-compare-card::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: #62645e;
+  content: "";
+}
+
+.compare-card-2 {
+  border-color: rgba(0, 240, 255, 0.27);
+}
+
+.compare-card-2::before {
+  background: #00f0ff;
+}
+
+.innovation-compare-kicker {
+  color: #a1a1aa;
+  font: 500 clamp(7px, 0.8vw, 10px) "DM Mono", monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.compare-card-2 .innovation-compare-kicker {
+  color: #00f0ff;
+}
+
+.innovation-compare-card h3 {
+  margin: 10px 0 16px;
+  color: #e2e2e2;
+  font: 600 clamp(13px, 1.7vw, 22px) "Manrope", sans-serif;
+}
+
+.innovation-compare-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.innovation-compare-card li {
+  padding: 8px 10px;
+  border: 1px solid #2a2b26;
+  background: #20211d;
+  color: #d7d8d1;
+  font-size: clamp(8px, 0.9vw, 12px);
+  line-height: 1.3;
+}
+
+.compare-card-2 li {
+  border-color: rgba(0, 240, 255, 0.2);
+  color: #b6faff;
+}
+
+.variant-caudex-porter {
+  display: block;
+  padding: 6% 7%;
+  background:
+    radial-gradient(ellipse 60% 60% at 50% 50%, rgba(255, 247, 205, 0.04), transparent 70%),
+    #121212;
+}
+
+.variant-caudex-porter::before {
+  display: none;
+}
+
+.porter-heading {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 4%;
+}
+
+.porter-heading .slide-eyebrow {
+  margin-bottom: 8px;
+}
+
+.porter-heading .slide-title {
+  color: var(--slide-accent);
+  font-size: clamp(19px, 2.8vw, 36px);
+}
+
+.porter-rows {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.porter-row {
+  display: grid;
+  min-height: 37px;
+  grid-template-columns: minmax(110px, 1fr) minmax(80px, 2fr) minmax(60px, 0.55fr);
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 247, 205, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.porter-row:nth-child(even) {
+  border-color: rgba(255, 247, 205, 0.22);
+  background: rgba(255, 247, 205, 0.045);
+}
+
+.porter-row strong {
+  color: var(--slide-accent);
+  font-size: clamp(8px, 0.95vw, 12px);
+}
+
+.porter-track {
+  display: block;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.porter-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(to right, var(--slide-accent), #faf0b5);
+}
+
+.porter-rating {
+  color: #e5dfc2;
+  font-size: clamp(8px, 0.85vw, 11px);
+  font-weight: 700;
+  text-align: right;
+}
+
+.porter-note {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0 0;
+  color: #a79f8e;
+  font-size: clamp(8px, 0.9vw, 12px);
+  font-style: italic;
+}
+
+.variant-innovation-leaders-table {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6%;
+  background:
+    radial-gradient(ellipse at center, rgba(42, 45, 44, 0.38), transparent 70%),
+    #121212;
+}
+
+.variant-innovation-leaders-table::before,
+.variant-innovation-local-hub::before,
+.variant-innovation-benefits::before {
+  display: none;
+}
+
+.innovation-table-heading,
+.innovation-benefits-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4%;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #2a2b26;
+}
+
+.innovation-table-heading .slide-title,
+.innovation-benefits-heading .slide-title {
+  color: #e2e2e2;
+  font-size: clamp(18px, 2.7vw, 34px);
+}
+
+.innovation-table-heading .innovation-compare-label,
+.innovation-benefits-heading .innovation-compare-label {
+  color: #00f0ff;
+}
+
+.innovation-table-wrapper {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid #292a25;
+  background: #10110f;
+}
+
+.innovation-table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 500 clamp(7px, 0.75vw, 10px) "DM Mono", monospace;
+  text-align: left;
+}
+
+.innovation-table-wrapper th,
+.innovation-table-wrapper td {
+  min-width: 65px;
+  padding: clamp(5px, 0.75vw, 10px);
+  border-bottom: 1px solid #292a25;
+  color: #a1a1aa;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.innovation-table-wrapper th {
+  color: #00f0ff;
+  background: #1a1c1c;
+  font-size: 0.9em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.innovation-table-wrapper td.table-primary-cell {
+  color: #e2e2e2;
+}
+
+.innovation-table-wrapper tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.variant-innovation-local-hub {
+  isolation: isolate;
+  justify-content: flex-start;
+  padding: 5.5%;
+  background: #121212;
+}
+
+.innovation-hub-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: stretch;
+  gap: 5%;
+}
+
+.innovation-hub-information {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.innovation-hub-information > .slide-title {
+  color: #e2e2e2;
+  font-size: clamp(20px, 3vw, 39px);
+}
+
+.innovation-hub-subtitle {
+  margin: 6px 0 14px;
+  color: #00f0ff;
+  font: 600 clamp(12px, 1.45vw, 19px) "Manrope", sans-serif;
+}
+
+.innovation-hub-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.innovation-hub-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid #292a25;
+  background: #181916;
+}
+
+.innovation-hub-metric strong {
+  color: #e2e2e2;
+  font: 700 clamp(14px, 1.8vw, 24px) "Manrope", sans-serif;
+}
+
+.innovation-hub-metric span {
+  color: #a1a1aa;
+  font: 500 clamp(7px, 0.75vw, 10px) "DM Mono", monospace;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.innovation-hub-information > .slide-body {
+  margin: 0 0 12px;
+  color: #c4c7c7;
+  font-size: clamp(8px, 0.85vw, 11px);
+}
+
+.innovation-hub-organizations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.innovation-hub-organization {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+  padding: 7px;
+  border: 1px solid #292a25;
+  background: #181916;
+}
+
+.innovation-hub-organization strong {
+  color: #e2e2e2;
+  font: 500 clamp(8px, 0.8vw, 11px) "DM Mono", monospace;
+}
+
+.innovation-hub-organization span {
+  color: #a1a1aa;
+  font-size: clamp(7px, 0.7vw, 9px);
+}
+
+.innovation-hub-map {
+  position: relative;
+  align-self: center;
+  display: grid;
+  width: 100%;
+  height: 78%;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #292a25;
+  background: #181916;
+}
+
+.innovation-hub-map::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, #121212e8, #12121233, #121212cc);
+  content: "";
+}
+
+.innovation-hub-map img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.5;
+  filter: grayscale(1);
+}
+
+.innovation-hub-marker {
+  position: relative;
+  z-index: 1;
+  width: 17px;
+  height: 17px;
+  border: 4px solid rgba(0, 240, 255, 0.3);
+  border-radius: 50%;
+  background: #00f0ff;
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.8);
+}
+
+.innovation-hub-location {
+  position: absolute;
+  z-index: 1;
+  bottom: 12%;
+  padding: 6px 9px;
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  background: #10110fee;
+  color: #00f0ff;
+  font: 500 clamp(7px, 0.8vw, 10px) "DM Mono", monospace;
+  letter-spacing: 0.08em;
+}
+
+.variant-innovation-benefits {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6%;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    #121212;
+  background-size: 42px 42px;
+}
+
+.innovation-benefits-heading {
+  margin-bottom: 5%;
+}
+
+.innovation-benefit-cards {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  min-height: 55%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3%;
+}
+
+.innovation-benefit-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 8%;
+  border: 1px solid #292a25;
+  background: #181916;
+}
+
+.innovation-benefit-number {
+  position: absolute;
+  top: 2%;
+  right: 4%;
+  color: rgba(91, 94, 87, 0.3);
+  font: 800 clamp(40px, 6vw, 74px)/1 "DM Mono", monospace;
+}
+
+.innovation-benefit-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.innovation-benefit-icon {
+  margin-bottom: 13px;
+  color: #00f0ff;
+  font-size: clamp(19px, 2.5vw, 32px);
+}
+
+.innovation-benefit-content h3 {
+  margin: 0 0 8px;
+  color: #e2e2e2;
+  font: 600 clamp(11px, 1.3vw, 17px)/1.3 "Manrope", sans-serif;
+}
+
+.innovation-benefit-content p {
+  margin: 0;
+  color: #a1a1aa;
+  font-size: clamp(8px, 0.85vw, 11px);
+  line-height: 1.55;
+}
+
+.variant-caudex-identity,
+.variant-caudex-products,
+.variant-caudex-market-segments,
+.variant-caudex-pest {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6%;
+}
+
+.variant-caudex-identity::before,
+.variant-caudex-products::before,
+.variant-caudex-market-segments::before,
+.variant-caudex-pest::before {
+  display: none;
+}
+
+.caudex-pattern-heading {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-bottom: 4%;
+}
+
+.caudex-pattern-heading .slide-eyebrow {
+  margin-bottom: 9px;
+}
+
+.caudex-pattern-heading .slide-title {
+  color: var(--slide-accent);
+  font-size: clamp(21px, 3.2vw, 40px);
+}
+
+.caudex-pattern-heading .slide-body {
+  margin-top: 9px;
+  font-size: clamp(8px, 0.95vw, 12px);
+}
+
+.caudex-identity-columns {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.caudex-identity-panel {
+  padding: 5% 6%;
+  border: 1px solid color-mix(in srgb, var(--slide-accent) 24%, transparent);
+  background: rgba(255, 247, 205, 0.035);
+}
+
+.caudex-identity-panel:first-child {
+  border-right: 0;
+  background: rgba(255, 247, 205, 0.05);
+}
+
+.caudex-identity-panel::before {
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-bottom: 14px;
+  background: var(--slide-accent);
+  content: "";
+}
+
+.caudex-identity-panel h3 {
+  margin: 0 0 16px;
+  color: var(--slide-accent);
+  font: 600 clamp(9px, 0.9vw, 11px) "DM Mono", monospace;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.caudex-identity-panel p {
+  margin: 0;
+  color: var(--slide-accent);
+  font-size: clamp(11px, 1.4vw, 18px);
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.caudex-identity-panel:nth-child(2) p {
+  color: #a79f8e;
+  font-weight: 400;
+}
+
+.caudex-identity-stack {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4%;
+}
+
+.caudex-identity-stack .caudex-identity-stack-label {
+  padding: 5px 4px 5px 0;
+  border: 0;
+  color: rgba(167, 159, 142, 0.65);
+}
+
+.caudex-identity-stack span,
+.caudex-product-tag,
+.caudex-segment-product,
+.caudex-pest-impact {
+  padding: 5px 9px;
+  border: 1px solid color-mix(in srgb, var(--slide-accent) 32%, transparent);
+  color: var(--slide-accent);
+  font: 500 clamp(7px, 0.75vw, 10px) "DM Mono", monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.caudex-product-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2%;
+}
+
+.caudex-product-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 5%;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.caudex-product-card::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(to right, var(--slide-accent), #faf0b5);
+  content: "";
+}
+
+.caudex-product-card:nth-child(2)::before {
+  background: rgba(255, 247, 205, 0.3);
+}
+
+.caudex-product-card:nth-child(3)::before {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.caudex-product-logo {
+  width: auto;
+  max-width: 78%;
+  max-height: 48px;
+  margin-bottom: 5%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.caudex-product-domain {
+  margin-bottom: 8px;
+  color: color-mix(in srgb, var(--slide-accent) 72%, #a79f8e);
+  font: 500 clamp(8px, 0.9vw, 12px) "DM Mono", monospace;
+  letter-spacing: 0.04em;
+}
+
+.caudex-product-card h3 {
+  margin: 4px 0 7px;
+  color: #f1f0e9;
+  font: 800 clamp(16px, 2vw, 24px) "Manrope", sans-serif;
+}
+
+.caudex-product-card:first-child h3,
+.caudex-product-title-accent {
+  color: var(--slide-accent);
+}
+
+.caudex-product-card p {
+  flex: 1;
+  margin: 0 0 12px;
+  color: #b7b5ac;
+  font-size: clamp(8px, 0.9vw, 12px);
+  line-height: 1.5;
+}
+
+.caudex-product-tag {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.caudex-product-footer,
+.caudex-segment-footer {
+  position: relative;
+  z-index: 1;
+  margin: 3% 0 0;
+  color: #aaa79c;
+  font: 500 clamp(7px, 0.8vw, 10px) "DM Mono", monospace;
+  text-align: center;
+}
+
+.caudex-market-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  height: 100%;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  column-gap: 6%;
+}
+
+.caudex-segment-background-number {
+  position: absolute;
+  top: 50%;
+  right: -2%;
+  color: rgba(255, 247, 205, 0.025);
+  font: 900 clamp(120px, 26vw, 320px)/1 "Manrope", sans-serif;
+  letter-spacing: -0.05em;
+  pointer-events: none;
+  transform: translateY(-50%);
+  user-select: none;
+}
+
+.caudex-market-information {
+  grid-row: 1 / 3;
+}
+
+.caudex-market-information .slide-eyebrow {
+  margin-bottom: 10px;
+}
+
+.caudex-market-information .slide-title {
+  margin-bottom: 14px;
+  color: var(--slide-accent);
+  font-size: clamp(22px, 3.4vw, 44px);
+  line-height: 1.1;
+}
+
+.caudex-market-information .slide-body {
+  margin: 0 0 7%;
+  color: #a79f8e;
+  font-size: clamp(9px, 1.1vw, 15px);
+}
+
+.caudex-market-stat {
+  display: flex;
+  flex-direction: column;
+  padding: 6%;
+  border-left: 3px solid var(--slide-accent);
+  background: rgba(255, 247, 205, 0.05);
+}
+
+.caudex-market-stat strong {
+  margin-bottom: 7px;
+  color: var(--slide-accent);
+  font: 900 clamp(38px, 6vw, 62px)/1 "Manrope", sans-serif;
+}
+
+.caudex-market-stat-label {
+  margin-bottom: 5px;
+  color: var(--slide-accent);
+  font-size: clamp(9px, 1vw, 13px);
+}
+
+.caudex-market-stat-source {
+  color: #a79f8e;
+  font-size: clamp(8px, 0.9vw, 12px);
+}
+
+.caudex-segment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.caudex-segment-card {
+  padding: 5%;
+  border: 1px solid color-mix(in srgb, var(--slide-accent) 24%, transparent);
+  background: rgba(255, 247, 205, 0.05);
+}
+
+.caudex-segment-card:nth-child(2) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.caudex-segment-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.caudex-segment-label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--slide-accent);
+  font: 600 clamp(8px, 0.8vw, 11px) "DM Mono", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.caudex-segment-heading h3 {
+  margin: 0;
+  color: #f1f0e9;
+  font: 700 clamp(12px, 1.4vw, 18px) "Manrope", sans-serif;
+}
+
+.caudex-segment-product {
+  padding: 4px 9px;
+  background: rgba(255, 247, 205, 0.1);
+  white-space: nowrap;
+}
+
+.caudex-segment-card:first-child .caudex-segment-product {
+  background: var(--slide-accent);
+  color: #121212;
+}
+
+.caudex-segment-card p {
+  margin: 0;
+  color: #c2bfb4;
+  font-size: clamp(8px, 0.95vw, 12px);
+  line-height: 1.55;
+}
+
+.caudex-segment-footer {
+  grid-column: 2;
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-left: 2px solid color-mix(in srgb, var(--slide-accent) 42%, transparent);
+  background: rgba(255, 255, 255, 0.02);
+  color: #a79f8e;
+  font-size: clamp(8px, 0.9vw, 12px);
+  font-style: italic;
+  text-align: left;
+}
+
+.caudex-pest-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.variant-caudex-pest::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--slide-accent) 40%, transparent);
+  content: "";
+}
+
+.caudex-pest-card {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 4%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.caudex-pest-initial {
+  display: grid;
+  width: clamp(34px, 5vw, 48px);
+  height: clamp(34px, 5vw, 48px);
+  flex: 0 0 clamp(34px, 5vw, 48px);
+  place-items: center;
+  color: var(--slide-accent);
+  font: 900 clamp(16px, 2.2vw, 20px)/1 "Manrope", sans-serif;
+  background: rgba(255, 247, 205, 0.15);
+  border: 1px solid color-mix(in srgb, var(--slide-accent) 30%, transparent);
+}
+
+.caudex-pest-card:first-child .caudex-pest-initial {
+  border: 0;
+  background: var(--slide-accent);
+  color: #121212;
+}
+
+.caudex-pest-details {
+  min-width: 0;
+}
+
+.caudex-pest-details h3 {
+  margin: 0;
+  color: #f1f0e9;
+  font: 600 clamp(11px, 1.2vw, 15px) "Manrope", sans-serif;
+}
+
+.caudex-pest-details p {
+  margin: 5px 0 8px;
+  color: #b7b5ac;
+  font-size: clamp(8px, 0.85vw, 11px);
+  line-height: 1.45;
+}
+
+.caudex-pest-impact {
+  display: inline-block;
+  padding: 3px 6px;
+}
+
+@media (max-width: 800px) {
+  .caudex-product-grid {
+    gap: 1.5%;
+  }
+
+  .caudex-product-card {
+    padding: 4%;
+  }
+
+  .caudex-pest-grid {
+    gap: 7px;
+  }
+
+  .caudex-pest-card {
+    gap: 7px;
+    padding: 3%;
+  }
+
+  .caudex-market-layout {
+    column-gap: 3%;
+  }
+}
+
+.variant-caudex-levitt,
+.variant-caudex-microenvironment,
+.variant-caudex-org-chart,
+.variant-caudex-digital-presence {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6%;
+}
+
+.variant-caudex-levitt::before,
+.variant-caudex-microenvironment::before,
+.variant-caudex-org-chart::before,
+.variant-caudex-digital-presence::before {
+  display: none;
+}
+
+.variant-caudex-levitt {
+  background:
+    radial-gradient(ellipse 70% 60% at 30% 50%, rgba(255, 247, 205, 0.04), transparent 70%),
+    #10110f;
+}
+
+.caudex-levitt-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.5fr);
+  align-items: center;
+  gap: 5%;
+}
+
+.caudex-levitt-diagram {
+  position: relative;
+  width: min(100%, 280px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+}
+
+.caudex-levitt-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  border-radius: 50%;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.caudex-levitt-ring span {
+  padding: 6px 3px 0;
+  color: rgba(255, 247, 205, 0.55);
+  font: 600 clamp(6px, 0.65vw, 9px) "DM Mono", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.caudex-levitt-ring-4 {
+  width: 96%;
+  height: 96%;
+  border: 1px dashed rgba(255, 247, 205, 0.25);
+  background: rgba(255, 247, 205, 0.02);
+}
+
+.caudex-levitt-ring-3 {
+  width: 71.5%;
+  height: 71.5%;
+  border: 1px solid rgba(255, 247, 205, 0.35);
+  background: rgba(255, 247, 205, 0.03);
+}
+
+.caudex-levitt-ring-2 {
+  width: 48%;
+  height: 48%;
+  border: 1px solid rgba(255, 247, 205, 0.5);
+  background: rgba(255, 247, 205, 0.05);
+}
+
+.caudex-levitt-ring-1 {
+  width: 26%;
+  height: 26%;
+  align-items: center;
+  border: 1px solid var(--slide-accent);
+  background: rgba(255, 247, 205, 0.15);
+  box-shadow: 0 0 16px rgba(255, 247, 205, 0.2);
+}
+
+.caudex-levitt-ring-1 span {
+  padding: 0 3px;
+  color: var(--slide-accent);
+  font-size: clamp(6px, 0.62vw, 9px);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  white-space: pre-line;
+}
+
+.caudex-levitt-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.caudex-levitt-card {
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 247, 205, 0.2);
+  border-left: 3px solid var(--slide-accent);
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.caudex-levitt-card-1 {
+  border-color: rgba(255, 247, 205, 0.3);
+  border-left-color: var(--slide-accent);
+  background: rgba(255, 247, 205, 0.07);
+}
+
+.caudex-levitt-card-2 {
+  border-left-color: #faf0b5;
+}
+
+.caudex-levitt-card-3 {
+  border-color: rgba(255, 247, 205, 0.15);
+  border-left-color: rgba(255, 247, 205, 0.5);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.caudex-levitt-card-4 {
+  border-color: rgba(255, 247, 205, 0.1);
+  border-left-color: rgba(255, 247, 205, 0.3);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.caudex-levitt-card h3 {
+  margin: 0 0 2px;
+  color: var(--slide-accent);
+  font: 700 clamp(8px, 0.85vw, 11px) "DM Mono", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.caudex-levitt-card-2 h3 {
+  color: #faf0b5;
+}
+
+.caudex-levitt-card-3 h3 {
+  color: rgba(255, 247, 205, 0.7);
+}
+
+.caudex-levitt-card-4 h3 {
+  color: rgba(167, 159, 142, 0.7);
+}
+
+.caudex-levitt-card p {
+  margin: 0;
+  color: #a79f8e;
+  font-size: clamp(8px, 0.95vw, 13px);
+  line-height: 1.4;
+}
+
+.variant-caudex-microenvironment {
+  background:
+    radial-gradient(ellipse 65% 70% at 70% 45%, rgba(255, 247, 205, 0.055), transparent 68%),
+    #10110f;
+}
+
+.caudex-microenvironment-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.caudex-microenvironment-card {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr);
+  align-items: start;
+  column-gap: 16px;
+  padding: 22px;
+  border: 1px solid rgba(255, 247, 205, 0.2);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.caudex-microenvironment-card-1 {
+  border-color: rgba(255, 247, 205, 0.3);
+  background: rgba(255, 247, 205, 0.07);
+}
+
+.caudex-microenvironment-card-3 {
+  border-color: rgba(255, 247, 205, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.caudex-microenvironment-card-4 {
+  border-color: rgba(255, 247, 205, 0.12);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.caudex-microenvironment-icon {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border: 1px solid rgba(255, 247, 205, 0.28);
+  border-radius: 4px;
+  background: rgba(255, 247, 205, 0.06);
+  color: var(--slide-accent);
+  font-size: 21px;
+}
+
+.caudex-microenvironment-copy h3 {
+  margin: 2px 0 5px;
+  color: var(--slide-accent);
+  font: 800 clamp(10px, 1.2vw, 16px) "Manrope", sans-serif;
+}
+
+.caudex-microenvironment-copy p {
+  margin: 0;
+  color: #a79f8e;
+  font-size: clamp(8px, 1vw, 14px);
+  line-height: 1.4;
+}
+
+.caudex-microenvironment-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+  color: #a79f8e;
+  font-size: clamp(8px, 0.95vw, 13px);
+  font-style: italic;
+  text-align: center;
+}
+
+.caudex-microenvironment-footer::before,
+.caudex-microenvironment-footer::after {
+  width: 34px;
+  height: 1px;
+  flex: 0 0 auto;
+  background: rgba(255, 247, 205, 0.3);
+  content: "";
+}
+
+.variant-caudex-org-chart::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, var(--slide-accent), transparent);
+  content: "";
+}
+
+.caudex-org-structure {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.caudex-org-connections {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.caudex-org-connection {
+  fill: none;
+  stroke: rgba(255, 247, 205, 0.48);
+  stroke-width: 0.45;
+  stroke-linecap: round;
+  stroke-dasharray: 0.8 2.2;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 2px rgba(255, 247, 205, 0.35));
+  animation: caudex-org-dots 2.8s linear infinite;
+}
+
+.caudex-org-connection:nth-child(2) { animation-delay: 0.18s; }
+.caudex-org-connection:nth-child(3) { animation-delay: 0.36s; }
+.caudex-org-connection:nth-child(4) { animation-delay: 0.54s; }
+.caudex-org-connection:nth-child(5) { animation-delay: 0.72s; }
+.caudex-org-connection:nth-child(6) { animation-delay: 0.9s; }
+
+@keyframes caudex-org-dots {
+  from { stroke-dashoffset: 0; opacity: 0.35; }
+  45% { opacity: 0.85; }
+  to { stroke-dashoffset: -6; opacity: 0.35; }
+}
+
+.caudex-org-root {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: fit-content;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  padding: 12px 28px;
+  border: 1px solid rgba(255, 247, 205, 0.45);
+  background: rgba(255, 247, 205, 0.1);
+  text-align: center;
+}
+
+.caudex-org-root span {
+  margin-bottom: 4px;
+  color: rgba(255, 247, 205, 0.6);
+  font-size: clamp(7px, 0.8vw, 12px);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.caudex-org-root strong {
+  color: var(--slide-accent);
+  font-size: clamp(10px, 1.2vw, 17px);
+}
+
+.caudex-org-departments {
+  position: relative;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 10px;
+  row-gap: 22px;
+  margin-top: 32px;
+}
+
+.caudex-org-node {
+  position: relative;
+  z-index: 1;
+  padding: 12px 8px;
+  border: 1px solid rgba(255, 247, 205, 0.16);
+  background: rgba(255, 255, 255, 0.025);
+  text-align: center;
+}
+
+.caudex-org-node-1 { grid-column: 1 / span 3; border-color: rgba(74, 144, 217, 0.25); background: rgba(74, 144, 217, 0.08); }
+.caudex-org-node-2 { grid-column: 4 / span 3; border-color: rgba(255, 247, 205, 0.2); background: rgba(255, 247, 205, 0.07); }
+.caudex-org-node-3 { grid-column: 7 / span 3; }
+.caudex-org-node-4 { grid-column: 10 / span 3; border-color: rgba(255, 200, 100, 0.18); background: rgba(255, 200, 100, 0.06); }
+.caudex-org-node-5 { grid-column: 2 / span 3; }
+.caudex-org-node-6 { grid-column: 5 / span 3; }
+.caudex-org-node-7 { grid-column: 8 / span 3; }
+
+.caudex-org-node strong,
+.caudex-org-node span {
+  display: block;
+}
+
+.caudex-org-node strong {
+  margin-bottom: 5px;
+  color: var(--slide-accent);
+  font-size: clamp(7px, 0.75vw, 10px);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.caudex-org-node span {
+  color: #a79f8e;
+  font-size: clamp(7px, 0.9vw, 13px);
+  line-height: 1.25;
+}
+
+.caudex-org-footer {
+  position: relative;
+  z-index: 1;
+  margin: 20px 0 0;
+  padding: 10px 16px;
+  border-left: 2px solid rgba(255, 247, 205, 0.2);
+  color: #a79f8e;
+  font-size: clamp(8px, 0.95vw, 13px);
+}
+
+.variant-caudex-digital-presence {
+  background:
+    linear-gradient(rgba(255, 247, 205, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 247, 205, 0.02) 1px, transparent 1px),
+    #10110f;
+  background-size: 80px 80px;
+}
+
+.variant-caudex-digital-presence::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--slide-accent) 50%, transparent);
+  content: "";
+}
+
+.caudex-digital-presence-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.caudex-digital-presence-card {
+  position: relative;
+  min-width: 0;
+  transition: transform 0.22s ease;
+}
+
+.caudex-digital-presence-card:hover {
+  z-index: 2;
+  transform: translateY(-3px);
+}
+
+.caudex-digital-presence-card h3 {
+  margin: 0 0 8px;
+  color: var(--slide-accent);
+  font-size: clamp(7px, 0.8vw, 11px);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.caudex-digital-presence-frame {
+  height: clamp(48px, 10vw, 100px);
+  overflow: hidden;
+  border: 1px solid rgba(255, 247, 205, 0.2);
+  border-radius: 3px;
+}
+
+.caudex-digital-presence-frame img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  opacity: 0.85;
+  filter: grayscale(20%);
+  transition: transform 0.35s ease, opacity 0.2s ease, filter 0.2s ease;
+}
+
+.caudex-digital-presence-card:hover img {
+  transform: scale(1.35);
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+.caudex-digital-presence-card p {
+  margin: 8px 0 0;
+  color: #a79f8e;
+  font: clamp(7px, 0.85vw, 13px) "DM Mono", monospace;
+}
+
+.caudex-digital-presence-note {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 22px;
+  color: #a79f8e;
+  font-size: clamp(8px, 1vw, 14px);
+  font-style: italic;
+}
+
+.caudex-digital-presence-note::before {
+  width: 24px;
+  height: 1px;
+  flex: 0 0 auto;
+  background: rgba(255, 247, 205, 0.3);
+  content: "";
+}
+
+@media (max-width: 800px) {
+  .caudex-levitt-layout {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 3%;
+  }
+
+  .caudex-microenvironment-card {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .caudex-microenvironment-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .caudex-org-departments {
+    column-gap: 5px;
+    row-gap: 12px;
+    margin-top: 24px;
+  }
+
+  .caudex-org-node {
+    padding: 8px 4px;
+  }
+
+  .caudex-digital-presence-grid {
+    gap: 6px;
+  }
+}
+
 .preview-footer {
   letter-spacing: 0.02em;
 }
@@ -1779,6 +3751,85 @@ button {
 
   .slide-cards {
     gap: 5px;
+  }
+
+  .innovation-stat-layout {
+    grid-template-columns: 1fr;
+    gap: 8%;
+  }
+
+  .innovation-table-wrapper table {
+    min-width: 520px;
+  }
+
+  .innovation-hub-layout {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 3%;
+  }
+
+  .innovation-hub-organizations {
+    gap: 4px;
+  }
+
+  .innovation-hub-organization {
+    padding: 5px;
+  }
+
+  .innovation-benefit-card {
+    padding: 6%;
+  }
+
+  .caudex-intro-columns {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 4%;
+  }
+
+  .caudex-value-cards {
+    gap: 5px;
+  }
+
+  .caudex-value-card {
+    padding: 6px 8px;
+  }
+
+  .innovation-company-pair {
+    height: 74%;
+    gap: 2%;
+  }
+
+  .innovation-company-body {
+    padding: 3%;
+  }
+
+  .innovation-company-tags {
+    gap: 3px;
+  }
+
+  .innovation-company-tags span {
+    padding: 3px 4px;
+  }
+
+  .porter-row {
+    grid-template-columns: minmax(75px, 1fr) minmax(40px, 1.1fr) minmax(48px, 0.65fr);
+    gap: 6px;
+    padding: 6px;
+  }
+
+  .innovation-compare-card {
+    padding: 7% 5%;
+  }
+
+  .innovation-compare-card li {
+    padding: 6px;
+  }
+
+  .innovation-stat-details {
+    gap: 6px;
+  }
+
+  .innovation-stat-card {
+    min-height: 58px;
+    padding: 7px;
   }
 
   .slide-card {
